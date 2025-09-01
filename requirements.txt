@@ -1,0 +1,3 @@
+
+# This project uses Node.js, not Python
+# If you need Python dependencies in the future, add them here
